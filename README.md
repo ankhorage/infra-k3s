@@ -3,7 +3,7 @@
 
 # Ankhorage k3s Infrastructure
 
-![license: MIT](././paradox/badges/license.svg) ![npm: v0.4.5](././paradox/badges/npm.svg) ![runtime: bun](././paradox/badges/runtime.svg) ![typescript: strict](././paradox/badges/typescript.svg) ![eslint: checked](././paradox/badges/eslint.svg) ![prettier: checked](././paradox/badges/prettier.svg) ![build: checked](././paradox/badges/build.svg) ![tests: configured](././paradox/badges/tests.svg) ![paradox: warnings](././paradox/badges/docs.svg)
+![license: MIT](././docs/badges/license.svg) ![npm: v0.4.5](././docs/badges/npm.svg) ![runtime: bun](././docs/badges/runtime.svg) ![typescript: strict](././docs/badges/typescript.svg) ![eslint: checked](././docs/badges/eslint.svg) ![prettier: checked](././docs/badges/prettier.svg) ![build: checked](././docs/badges/build.svg) ![tests: configured](././docs/badges/tests.svg) ![paradox: warnings](././docs/badges/docs.svg)
 
 Adapts portable infrastructure intent to k3s clusters on local Linux or host-key-pinned SSH nodes.
 
@@ -11,7 +11,7 @@ Provide a standalone k3s runtime adapter while delegating standard Kubernetes wo
 
 ## Documentation
 
-Open `./paradox/index.html` locally in your browser to browse the complete documentation.
+Open `./docs/index.html` locally in your browser to browse the complete documentation.
 
 ## Public API
 
@@ -40,21 +40,7 @@ Related symbols: `K3sAdapterOptions`
 
 ## Contributors
 
-<!-- readme: contributors -start -->
-<table>
-	<tbody>
-		<tr>
-            <td align="center">
-                <a href="https://github.com/artiphishle">
-                    <img src="https://avatars.githubusercontent.com/u/137318798?v=4" width="100;" alt="artiphishle"/>
-                    <br />
-                    <sub><b>Fabio Gartenmann</b></sub>
-                </a>
-            </td>
-		</tr>
-	<tbody>
-</table>
-<!-- readme: contributors -end -->
+<a href="https://github.com/artiphishle"><img src="https://avatars.githubusercontent.com/u/137318798?s=64" width="40" height="40" alt="artiphishle" /></a>
 
 ## Donation
 

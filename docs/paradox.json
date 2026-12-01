@@ -87,25 +87,19 @@
     }
   ],
   "config": null,
-  "entrypoints": [
-    "src/index.ts"
-  ],
+  "entrypoints": ["src/index.ts"],
   "modules": [
     {
       "path": "examples/basic-usage/index.ts",
       "isEntrypoint": false,
-      "dependencies": [
-        "src/index.ts"
-      ],
+      "dependencies": ["src/index.ts"],
       "exports": []
     },
     {
       "path": "src/constants/infra.ts",
       "isEntrypoint": false,
       "dependencies": [],
-      "exports": [
-        "infraAdapterDescriptor"
-      ]
+      "exports": ["infraAdapterDescriptor"]
     },
     {
       "path": "src/features/cluster-runtime/adapters/createK3sCliControlPlane.ts",
@@ -117,19 +111,13 @@
         "src/features/cluster-runtime/adapters/operateK3sCliAsync.ts",
         "src/types/k3sRuntime.ts"
       ],
-      "exports": [
-        "createK3sCliControlPlane"
-      ]
+      "exports": ["createK3sCliControlPlane"]
     },
     {
       "path": "src/features/cluster-runtime/adapters/createK3sNodeCommandExecutor.ts",
       "isEntrypoint": false,
-      "dependencies": [
-        "src/types/k3sRuntime.ts"
-      ],
-      "exports": [
-        "createK3sNodeCommandExecutor"
-      ]
+      "dependencies": ["src/types/k3sRuntime.ts"],
+      "exports": ["createK3sNodeCommandExecutor"]
     },
     {
       "path": "src/features/cluster-runtime/adapters/inspectK3sCliAsync.ts",
@@ -154,16 +142,12 @@
         "src/features/cluster-runtime/utils/createK3sTraefikConfigResource.ts",
         "src/types/k3sRuntime.ts"
       ],
-      "exports": [
-        "inspectK3sNetworkingAsync"
-      ]
+      "exports": ["inspectK3sNetworkingAsync"]
     },
     {
       "path": "src/features/cluster-runtime/adapters/k3sCliSupport.ts",
       "isEntrypoint": false,
-      "dependencies": [
-        "src/types/k3sRuntime.ts"
-      ],
+      "dependencies": ["src/types/k3sRuntime.ts"],
       "exports": [
         "assertNonNegativeInteger",
         "assertPositiveInteger",
@@ -205,9 +189,7 @@
         "src/features/cluster-runtime/utils/createK3sTraefikConfigResource.ts",
         "src/types/k3sRuntime.ts"
       ],
-      "exports": [
-        "reconcileK3sNetworkingAsync"
-      ]
+      "exports": ["reconcileK3sNetworkingAsync"]
     },
     {
       "path": "src/features/cluster-runtime/application/use-cases/destroyK3sRuntimeAsync.ts",
@@ -217,9 +199,7 @@
         "src/features/cluster-runtime/utils/createK3sOwners.ts",
         "src/types/k3sRuntime.ts"
       ],
-      "exports": [
-        "destroyK3sRuntimeAsync"
-      ]
+      "exports": ["destroyK3sRuntimeAsync"]
     },
     {
       "path": "src/features/cluster-runtime/application/use-cases/ensureK3sRuntimeAsync.ts",
@@ -230,9 +210,7 @@
         "src/features/cluster-runtime/utils/createKubernetesDriverRequest.ts",
         "src/types/k3sRuntime.ts"
       ],
-      "exports": [
-        "ensureK3sRuntimeAsync"
-      ]
+      "exports": ["ensureK3sRuntimeAsync"]
     },
     {
       "path": "src/features/cluster-runtime/application/use-cases/getK3sStatusAsync.ts",
@@ -242,9 +220,7 @@
         "src/features/cluster-runtime/utils/createK3sOwners.ts",
         "src/types/k3sRuntime.ts"
       ],
-      "exports": [
-        "getK3sStatusAsync"
-      ]
+      "exports": ["getK3sStatusAsync"]
     },
     {
       "path": "src/features/cluster-runtime/application/use-cases/planK3sRuntimeAsync.ts",
@@ -255,9 +231,7 @@
         "src/features/cluster-runtime/utils/createKubernetesDriverRequest.ts",
         "src/types/k3sRuntime.ts"
       ],
-      "exports": [
-        "planK3sRuntimeAsync"
-      ]
+      "exports": ["planK3sRuntimeAsync"]
     },
     {
       "path": "src/features/cluster-runtime/application/use-cases/prepareK3sRuntimeAsync.ts",
@@ -267,9 +241,7 @@
         "src/features/cluster-runtime/utils/resolveK3sNodeAccessAsync.ts",
         "src/types/k3sRuntime.ts"
       ],
-      "exports": [
-        "prepareK3sRuntimeAsync"
-      ]
+      "exports": ["prepareK3sRuntimeAsync"]
     },
     {
       "path": "src/features/cluster-runtime/application/use-cases/suspendK3sRuntimeAsync.ts",
@@ -279,9 +251,7 @@
         "src/features/cluster-runtime/utils/createK3sOwners.ts",
         "src/types/k3sRuntime.ts"
       ],
-      "exports": [
-        "suspendK3sRuntimeAsync"
-      ]
+      "exports": ["suspendK3sRuntimeAsync"]
     },
     {
       "path": "src/features/cluster-runtime/application/use-cases/validateK3sRuntimeAsync.ts",
@@ -290,9 +260,7 @@
         "src/features/cluster-runtime/application/use-cases/prepareK3sRuntimeAsync.ts",
         "src/types/k3sRuntime.ts"
       ],
-      "exports": [
-        "validateK3sRuntimeAsync"
-      ]
+      "exports": ["validateK3sRuntimeAsync"]
     },
     {
       "path": "src/features/cluster-runtime/composition/createInfraAdapter.ts",
@@ -308,50 +276,31 @@
         "src/features/cluster-runtime/application/use-cases/validateK3sRuntimeAsync.ts",
         "src/types/k3sRuntime.ts"
       ],
-      "exports": [
-        "createInfraAdapter"
-      ]
+      "exports": ["createInfraAdapter"]
     },
     {
       "path": "src/features/cluster-runtime/utils/createK3sOwners.ts",
       "isEntrypoint": false,
-      "dependencies": [
-        "src/types/k3sRuntime.ts"
-      ],
-      "exports": [
-        "createK3sClusterOwner",
-        "createK3sNodeOwner"
-      ]
+      "dependencies": ["src/types/k3sRuntime.ts"],
+      "exports": ["createK3sClusterOwner", "createK3sNodeOwner"]
     },
     {
       "path": "src/features/cluster-runtime/utils/createK3sTraefikConfigResource.ts",
       "isEntrypoint": false,
-      "dependencies": [
-        "src/types/k3sRuntime.ts"
-      ],
-      "exports": [
-        "createK3sTraefikConfigResource"
-      ]
+      "dependencies": ["src/types/k3sRuntime.ts"],
+      "exports": ["createK3sTraefikConfigResource"]
     },
     {
       "path": "src/features/cluster-runtime/utils/createKubernetesDriverRequest.ts",
       "isEntrypoint": false,
-      "dependencies": [
-        "src/types/k3sRuntime.ts"
-      ],
-      "exports": [
-        "createKubernetesDriverRequest"
-      ]
+      "dependencies": ["src/types/k3sRuntime.ts"],
+      "exports": ["createKubernetesDriverRequest"]
     },
     {
       "path": "src/features/cluster-runtime/utils/getK3sClusterIdentity.ts",
       "isEntrypoint": false,
-      "dependencies": [
-        "src/types/k3sRuntime.ts"
-      ],
-      "exports": [
-        "getK3sClusterIdentity"
-      ]
+      "dependencies": ["src/types/k3sRuntime.ts"],
+      "exports": ["getK3sClusterIdentity"]
     },
     {
       "path": "src/features/cluster-runtime/utils/getK3sClusterSpec.ts",
@@ -360,19 +309,13 @@
         "src/features/cluster-runtime/utils/getK3sClusterIdentity.ts",
         "src/types/k3sRuntime.ts"
       ],
-      "exports": [
-        "getK3sClusterSpec"
-      ]
+      "exports": ["getK3sClusterSpec"]
     },
     {
       "path": "src/features/cluster-runtime/utils/resolveK3sNodeAccessAsync.ts",
       "isEntrypoint": false,
-      "dependencies": [
-        "src/types/k3sRuntime.ts"
-      ],
-      "exports": [
-        "resolveK3sNodeAccessAsync"
-      ]
+      "dependencies": ["src/types/k3sRuntime.ts"],
+      "exports": ["resolveK3sNodeAccessAsync"]
     },
     {
       "path": "src/index.ts",
@@ -402,10 +345,7 @@
     {
       "path": "src/infraAdapter.test.ts",
       "isEntrypoint": false,
-      "dependencies": [
-        "src/index.ts",
-        "src/runtimeFixtures.test.ts"
-      ],
+      "dependencies": ["src/index.ts", "src/runtimeFixtures.test.ts"],
       "exports": []
     },
     {
@@ -431,21 +371,14 @@
     {
       "path": "src/k3sRuntime.test.ts",
       "isEntrypoint": false,
-      "dependencies": [
-        "src/index.ts",
-        "src/runtimeFixtures.test.ts"
-      ],
+      "dependencies": ["src/index.ts", "src/runtimeFixtures.test.ts"],
       "exports": []
     },
     {
       "path": "src/runtimeFixtures.test.ts",
       "isEntrypoint": false,
-      "dependencies": [
-        "src/index.ts"
-      ],
-      "exports": [
-        "FakeK3sControlPlane"
-      ]
+      "dependencies": ["src/index.ts"],
+      "exports": ["FakeK3sControlPlane"]
     },
     {
       "path": "src/types/k3sRuntime.ts",
@@ -486,12 +419,8 @@
         "line": 24,
         "column": 1
       },
-      "exportPaths": [
-        "src/index.ts"
-      ],
-      "relatedSymbols": [
-        "K3sAdapterOptions"
-      ],
+      "exportPaths": ["src/index.ts"],
+      "relatedSymbols": ["K3sAdapterOptions"],
       "signatures": [
         {
           "label": "(options?: K3sAdapterOptions) => InfraRuntimeAdapter<\"k3s\">",
@@ -524,13 +453,8 @@
         "line": 19,
         "column": 1
       },
-      "exportPaths": [
-        "src/index.ts"
-      ],
-      "relatedSymbols": [
-        "K3sCliControlPlaneOptions",
-        "K3sControlPlane"
-      ],
+      "exportPaths": ["src/index.ts"],
+      "relatedSymbols": ["K3sCliControlPlaneOptions", "K3sControlPlane"],
       "signatures": [
         {
           "label": "(options?: K3sCliControlPlaneOptions) => K3sControlPlane",
@@ -563,12 +487,8 @@
         "line": 14,
         "column": 1
       },
-      "exportPaths": [
-        "src/index.ts"
-      ],
-      "relatedSymbols": [
-        "K3sNodeCommandExecutor"
-      ],
+      "exportPaths": ["src/index.ts"],
+      "relatedSymbols": ["K3sNodeCommandExecutor"],
       "signatures": [
         {
           "label": "() => K3sNodeCommandExecutor",
@@ -594,9 +514,7 @@
         "line": 5,
         "column": 14
       },
-      "exportPaths": [
-        "src/index.ts"
-      ],
+      "exportPaths": ["src/index.ts"],
       "relatedSymbols": [],
       "signatures": [],
       "members": [],
@@ -616,13 +534,8 @@
         "line": 11,
         "column": 1
       },
-      "exportPaths": [
-        "src/index.ts"
-      ],
-      "relatedSymbols": [
-        "K3sCliControlPlaneOptions",
-        "K3sControlPlane"
-      ],
+      "exportPaths": ["src/index.ts"],
+      "relatedSymbols": ["K3sCliControlPlaneOptions", "K3sControlPlane"],
       "signatures": [],
       "members": [
         {
@@ -656,12 +569,8 @@
         "line": 39,
         "column": 1
       },
-      "exportPaths": [
-        "src/index.ts"
-      ],
-      "relatedSymbols": [
-        "K3sNodeCommandExecutor"
-      ],
+      "exportPaths": ["src/index.ts"],
+      "relatedSymbols": ["K3sNodeCommandExecutor"],
       "signatures": [],
       "members": [
         {
@@ -709,9 +618,7 @@
         "line": 46,
         "column": 1
       },
-      "exportPaths": [
-        "src/index.ts"
-      ],
+      "exportPaths": ["src/index.ts"],
       "relatedSymbols": [],
       "signatures": [],
       "members": [
@@ -753,12 +660,8 @@
         "line": 77,
         "column": 1
       },
-      "exportPaths": [
-        "src/index.ts"
-      ],
-      "relatedSymbols": [
-        "K3sNodeObservation"
-      ],
+      "exportPaths": ["src/index.ts"],
+      "relatedSymbols": ["K3sNodeObservation"],
       "signatures": [],
       "members": [
         {
@@ -813,13 +716,8 @@
         "line": 63,
         "column": 1
       },
-      "exportPaths": [
-        "src/index.ts"
-      ],
-      "relatedSymbols": [
-        "K3sNodeSpec",
-        "K3sTopology"
-      ],
+      "exportPaths": ["src/index.ts"],
+      "relatedSymbols": ["K3sNodeSpec", "K3sTopology"],
       "signatures": [],
       "members": [
         {
@@ -888,14 +786,8 @@
         "line": 109,
         "column": 1
       },
-      "exportPaths": [
-        "src/index.ts"
-      ],
-      "relatedSymbols": [
-        "K3sClusterObservation",
-        "K3sClusterSpec",
-        "K3sNodeAccess"
-      ],
+      "exportPaths": ["src/index.ts"],
+      "relatedSymbols": ["K3sClusterObservation", "K3sClusterSpec", "K3sNodeAccess"],
       "signatures": [],
       "members": [
         {
@@ -964,9 +856,7 @@
         "line": 148,
         "column": 1
       },
-      "exportPaths": [
-        "src/index.ts"
-      ],
+      "exportPaths": ["src/index.ts"],
       "relatedSymbols": [],
       "signatures": [],
       "members": [],
@@ -986,9 +876,7 @@
         "line": 91,
         "column": 1
       },
-      "exportPaths": [
-        "src/index.ts"
-      ],
+      "exportPaths": ["src/index.ts"],
       "relatedSymbols": [],
       "signatures": [],
       "members": [],
@@ -1008,14 +896,8 @@
         "line": 35,
         "column": 1
       },
-      "exportPaths": [
-        "src/index.ts"
-      ],
-      "relatedSymbols": [
-        "K3sNodeAccess",
-        "K3sNodeCommandRequest",
-        "K3sNodeCommandResult"
-      ],
+      "exportPaths": ["src/index.ts"],
+      "relatedSymbols": ["K3sNodeAccess", "K3sNodeCommandRequest", "K3sNodeCommandResult"],
       "signatures": [],
       "members": [
         {
@@ -1042,9 +924,7 @@
         "line": 20,
         "column": 1
       },
-      "exportPaths": [
-        "src/index.ts"
-      ],
+      "exportPaths": ["src/index.ts"],
       "relatedSymbols": [],
       "signatures": [],
       "members": [
@@ -1100,9 +980,7 @@
         "line": 28,
         "column": 1
       },
-      "exportPaths": [
-        "src/index.ts"
-      ],
+      "exportPaths": ["src/index.ts"],
       "relatedSymbols": [],
       "signatures": [],
       "members": [
@@ -1144,9 +1022,7 @@
         "line": 70,
         "column": 1
       },
-      "exportPaths": [
-        "src/index.ts"
-      ],
+      "exportPaths": ["src/index.ts"],
       "relatedSymbols": [],
       "signatures": [],
       "members": [
@@ -1195,9 +1071,7 @@
         "line": 57,
         "column": 1
       },
-      "exportPaths": [
-        "src/index.ts"
-      ],
+      "exportPaths": ["src/index.ts"],
       "relatedSymbols": [],
       "signatures": [],
       "members": [
@@ -1239,9 +1113,7 @@
         "line": 52,
         "column": 1
       },
-      "exportPaths": [
-        "src/index.ts"
-      ],
+      "exportPaths": ["src/index.ts"],
       "relatedSymbols": [],
       "signatures": [],
       "members": [
