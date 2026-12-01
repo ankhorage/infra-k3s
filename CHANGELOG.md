@@ -1,5 +1,11 @@
 # @ankhorage/k3s
 
+## 0.4.6
+
+### Patch Changes
+
+- d8831ca: update packages
+
 ## 0.4.5
 
 ### Patch Changes
